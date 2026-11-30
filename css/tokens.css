@@ -1,0 +1,317 @@
+/* =========================================================
+   DESIGN TOKENS — STUDIO SIGNAL (corpo)
+   Jour #eef2ef · nuit #0e1612 · signal #2f8f6a · mute #9bb5a8.
+   Space Grotesk + JetBrains Mono. Pas de glow.
+   ========================================================= */
+:root {
+  /* ---------- Palette brute ---------- */
+  --c-bg: #eef2ef;
+  --c-white: #ffffff;
+  --c-ink: #0e1612;
+  --c-ink-2: #1a2420;
+  --c-slate-700: #2a3832;
+  --c-slate-600: #3d4f47;
+  --c-muted: #5a6e64;
+  --c-slate-400: #9bb5a8;
+  --c-slate-300: #c5d4cc;
+  --c-line: #d4ddd7;
+  --c-slate-100: #e4ebe6;
+  --c-night: #0e1612;
+  --c-accent: #2f8f6a;
+  --c-accent-strong: #247556;
+  --c-accent-ink: #1a5a42;
+  --c-accent-soft: #e2f0ea;
+  --c-accent-line: #a8cfc0;
+
+  /* ---------- Typo ---------- */
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-ui: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --ui-case: none;
+  --ui-tracking: 0;
+  --display-case: none;
+  --display-leading: 1.02;
+
+  /* ---------- Formes ---------- */
+  --radius: 8px;
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+  --bw-xs: 1px;
+  --bw-sm: 1px;
+  --bw: 1px;
+  --bw-md: 1px;
+  --bw-lg: 1px;
+  --rule-style: solid;
+  --lift: none;
+  --dim-opacity: 0.55;
+
+  /* ---------- Ombres (plates, pas de glow) ---------- */
+  --shadow-color: rgba(14, 22, 18, 0.1);
+  --shadow-sm: none;
+  --shadow-md: 0 1px 0 rgba(14, 22, 18, 0.06);
+  --shadow-px: 0 1px 0 rgba(14, 22, 18, 0.06);
+  --shadow-px-lg: 0 16px 40px -20px rgba(14, 22, 18, 0.35);
+  --shadow-xl: 0 28px 56px -16px rgba(14, 22, 18, 0.55);
+
+  /* ---------- Surfaces ---------- */
+  --bg-page: var(--c-bg);
+  --bg-header: var(--c-night);
+  --bg-section: var(--c-white);
+  --bg-section-alt: var(--c-bg);
+  --bg-band: var(--c-ink-2);
+  --bg-band-accent: var(--c-night);
+  --bg-guide: var(--c-bg);
+  --bg-footer: var(--c-night);
+  --bg-card: var(--c-white);
+  --bg-inverse: var(--c-ink);
+  --section-rule: var(--c-line);
+  --header-border: rgba(155, 181, 168, 0.22);
+
+  /* ---------- Texte ---------- */
+  --text: var(--c-ink);
+  --text-body: var(--c-slate-700);
+  --text-muted: var(--c-muted);
+  --text-inverse: var(--c-bg);
+  --text-on-accent: var(--c-white);
+
+  /* ---------- Bordures & accents ---------- */
+  --border: var(--c-line);
+  --border-strong: var(--c-slate-300);
+  --divider: var(--c-line);
+  --accent: var(--c-accent);
+  --accent-strong: var(--c-accent-strong);
+  --accent-2: var(--c-accent);
+  --accent-2-strong: var(--c-accent);
+  --accent-ui: var(--c-slate-600);
+  --focus: var(--c-accent);
+  --link: var(--c-accent-strong);
+  --link-hover: var(--c-accent-ink);
+
+  /* ---------- Header (nuit) ---------- */
+  --header-text: var(--c-slate-400);
+  --header-text-muted: rgba(155, 181, 168, 0.7);
+  --brand-name: var(--c-white);
+  --brand-emblem-bg: var(--c-accent);
+  --brand-emblem-text: var(--c-white);
+  --brand-emblem-border: var(--c-accent);
+  --nav-hover: var(--c-white);
+  --nav-line: var(--c-accent);
+
+  /* ---------- Boutons ---------- */
+  --btn-radius: 4px;
+  --btn-border: var(--c-accent);
+  --btn-shadow: none;
+  --btn-shadow-hover: none;
+  --btn-shadow-sm: none;
+  --btn-primary-bg: var(--c-accent);
+  --btn-primary-text: var(--c-white);
+  --btn-primary-hover-bg: var(--c-accent-strong);
+  --btn-primary-hover-text: var(--c-white);
+  --btn-secondary-bg: var(--c-white);
+  --btn-secondary-text: var(--c-ink);
+  --btn-secondary-border: var(--c-slate-300);
+  --btn-secondary-hover-bg: var(--c-slate-100);
+  --btn-secondary-hover-text: var(--c-ink);
+  --btn-ghost-bg: var(--c-white);
+  --btn-ghost-text: var(--c-ink);
+  --btn-ghost-border: var(--c-slate-300);
+  --btn-ghost-border-style: solid;
+  --btn-ghost-shadow: none;
+  --btn-ghost-shadow-hover: none;
+  --btn-ghost-hover-bg: var(--c-accent-soft);
+  --btn-ghost-hover-text: var(--c-accent-strong);
+
+  /* ---------- Hero (bande nuit) ---------- */
+  --text-on-page: var(--c-bg);
+  --text-on-page-strong: var(--c-slate-400);
+  --hero-line-1: var(--c-white);
+  --hero-line-2: var(--c-accent);
+  --hero-line-2-stroke: 0 transparent;
+  --hero-title-shadow: none;
+  --hero-bio-bg: rgba(255, 255, 255, 0.04);
+  --hero-bio-text: var(--c-slate-400);
+  --hero-bio-strong: var(--c-white);
+  --hero-bio-accent: var(--c-accent);
+  --hero-bio-border: rgba(155, 181, 168, 0.2);
+  --tag-bg: rgba(255, 255, 255, 0.04);
+  --tag-text: var(--c-slate-400);
+  --tag-border: rgba(155, 181, 168, 0.28);
+  --tag-shadow: none;
+  --tag-hl-bg: rgba(47, 143, 106, 0.18);
+  --tag-hl-text: #7dcea8;
+  --tag-hl-border: rgba(47, 143, 106, 0.45);
+
+  /* ---------- CRT : moniteur studio ---------- */
+  --crt-radius: 6px;
+  --crt-bezel-radius: 2px;
+  --crt-plastic: #141c18;
+  --crt-shadow: 0 20px 48px -18px rgba(0, 0, 0, 0.65);
+  --crt-border: #24302a;
+  --crt-label: var(--c-slate-400);
+  --crt-label-muted: rgba(155, 181, 168, 0.55);
+  --crt-bezel: #0a100d;
+  --crt-screen: #050807;
+  --crt-scanlines: none;
+  --crt-overlay: linear-gradient(to bottom, rgba(14, 22, 18, 0.35) 0%, transparent 40%);
+  --crt-hud-bg: #0a100d;
+  --crt-progress-track: #24302a;
+  --crt-progress: var(--c-accent);
+  --crt-control-bg: #1a2420;
+  --crt-control-text: var(--c-slate-400);
+  --crt-control-border: #2a3832;
+  --crt-control-active-bg: var(--c-accent);
+  --crt-control-active-text: var(--c-white);
+  --crt-autoplay-text: var(--c-slate-400);
+  --crt-autoplay-border: #2a3832;
+  --crt-autoplay-hover: var(--c-white);
+  --crt-goto-border: var(--c-accent);
+  --hud-text: var(--c-white);
+  --hud-title: var(--c-white);
+  --hud-text-muted: var(--c-slate-400);
+  --hud-chip-bg: rgba(14, 22, 18, 0.8);
+  --hud-chip-text: var(--c-slate-400);
+  --hud-chip-border: rgba(155, 181, 168, 0.25);
+  --onair-bg: var(--c-accent);
+  --onair-text: var(--c-white);
+  --onair-border: var(--c-accent);
+
+  /* ---------- Bandeau signal (nuit) ---------- */
+  --hello-text: var(--c-white);
+  --hello-text-muted: var(--c-slate-400);
+  --hello-border: rgba(155, 181, 168, 0.2);
+  --hello-divider: rgba(155, 181, 168, 0.22);
+  --hello-shadow: none;
+  --smiley-bg: var(--c-accent);
+  --smiley-text: var(--c-white);
+  --mini-spec-bg: rgba(255, 255, 255, 0.04);
+
+  /* ---------- Fenêtres & cartes ---------- */
+  --card-border: var(--c-line);
+  --titlebar: var(--c-accent-soft);
+  --titlebar-text: var(--c-accent-ink);
+  --titlebar-2: var(--c-accent-soft);
+  --titlebar-3: var(--c-accent-soft);
+  --titlebar-4: var(--c-accent-soft);
+  --titlebar-5: var(--c-accent-soft);
+  --os-ctrl-bg: var(--c-white);
+  --os-ctrl-text: var(--c-muted);
+  --chip: var(--c-accent-soft);
+  --chip-text: var(--c-accent-ink);
+  --chip-border: var(--c-accent-line);
+  --chip-strong: var(--c-ink);
+  --chip-emphasis: var(--c-accent-soft);
+  --chip-emphasis-text: var(--c-accent-ink);
+  --chip-emphasis-border: var(--c-accent-line);
+  --chip-emphasis-strong: var(--c-accent-strong);
+  --chip-emphasis-shadow: none;
+  --period-bg: var(--c-slate-100);
+  --period-text: var(--c-slate-600);
+  --period-border: var(--c-line);
+  --bullet: var(--c-accent);
+  --deliv-bg: var(--c-white);
+  --deliv-text: var(--c-ink);
+  --deliv-hover-bg: var(--c-accent-soft);
+  --deliv-hover-text: var(--c-accent-strong);
+  --deliv-video-bg: var(--c-accent);
+  --deliv-video-text: var(--c-white);
+  --deliv-video-hover-bg: var(--c-accent-strong);
+  --deliv-video-hover-text: var(--c-white);
+
+  /* ---------- Bande projets (nuit) ---------- */
+  --band-head-bg: rgba(255, 255, 255, 0.04);
+  --band-head-text: var(--c-bg);
+  --band-head-title: var(--c-white);
+  --band-head-num: var(--c-accent);
+  --band-head-muted: var(--c-slate-400);
+  --band-head-border: rgba(155, 181, 168, 0.22);
+  --filter-bg: transparent;
+  --filter-text: var(--c-slate-400);
+  --filter-border: rgba(155, 181, 168, 0.3);
+  --filter-shadow: none;
+  --filter-active-bg: var(--c-accent);
+  --filter-active-text: var(--c-white);
+  --filter-active-border: var(--c-accent);
+  --tab-bg: rgba(255, 255, 255, 0.04);
+  --tab-text: var(--c-slate-400);
+  --tab-border: rgba(155, 181, 168, 0.25);
+  --tab-active-bg: var(--c-accent);
+  --tab-active-text: var(--c-white);
+  --tab-active-border: var(--c-accent);
+
+  /* ---------- Médias ---------- */
+  --media-bg: var(--c-slate-100);
+  --media-cell-bg: var(--c-line);
+  --media-contain-bg: var(--c-slate-100);
+  --media-filter: none;
+  --media-filter-hover: none;
+  --video-filter: none;
+  --video-filter-hover: none;
+  --scrollbar-thumb: var(--c-slate-300);
+  --scrollbar-track: var(--c-slate-100);
+  --hint-fade: linear-gradient(90deg, rgba(238, 242, 239, 0) 0%, rgba(238, 242, 239, 0.88) 55%, rgba(238, 242, 239, 0.98) 100%);
+  --hint-bg: var(--c-white);
+  --hint-text: var(--c-ink);
+  --hint-border: var(--c-line);
+  --hint-shadow: none;
+  --caption-bg: rgba(14, 22, 18, 0.78);
+  --caption-text: var(--c-white);
+  --caption-border: transparent;
+  --play-bg: var(--c-accent);
+  --play-text: var(--c-white);
+  --play-border: var(--c-accent);
+  --play-shadow: none;
+  --play-hover-bg: var(--c-accent-strong);
+  --play-hover-text: var(--c-white);
+
+  /* ---------- Parcours (jour) ---------- */
+  --guide-text: var(--c-slate-700);
+  --guide-text-strong: var(--c-ink);
+  --guide-text-muted: var(--c-muted);
+  --guide-title: var(--c-ink);
+  --guide-live: var(--c-accent-strong);
+  --panel-bg: var(--c-white);
+  --panel-border: var(--c-line);
+  --panel-divider: var(--c-line);
+  --panel-shadow: var(--shadow-px);
+  --row-bg: var(--c-bg);
+  --row-border: var(--c-line);
+  --bumper-bg: var(--c-accent-soft);
+  --bumper-border: var(--c-accent-line);
+  --bumper-kicker: var(--c-accent-strong);
+  --bumper-title: var(--c-ink);
+  --bumper-text: var(--c-slate-700);
+  --pill-bg: var(--c-white);
+  --pill-text: var(--c-accent-ink);
+  --pill-border: var(--c-accent-line);
+
+  /* ---------- Footer (nuit) ---------- */
+  --footer-text: var(--c-line);
+  --footer-lead: var(--c-slate-400);
+  --footer-text-muted: rgba(155, 181, 168, 0.65);
+  --footer-title: var(--c-white);
+  --footer-heading: var(--c-slate-400);
+  --footer-link-hover: var(--c-white);
+  --footer-divider: rgba(155, 181, 168, 0.15);
+  --email-bg: var(--c-white);
+  --email-text: var(--c-ink);
+  --email-border: var(--c-white);
+  --email-shadow: none;
+  --email-copy-bg: var(--c-accent);
+  --email-copy-text: var(--c-white);
+  --email-copy-hover-bg: var(--c-accent-strong);
+  --email-copy-hover-text: var(--c-white);
+  --visitor-bg: rgba(255, 255, 255, 0.04);
+  --visitor-border: rgba(155, 181, 168, 0.18);
+  --visitor-text: var(--c-slate-400);
+  --visitor-strong: var(--c-white);
+
+  /* ---------- Lightbox ---------- */
+  --lightbox-backdrop: rgba(14, 22, 18, 0.82);
+  --lightbox-border: var(--c-line);
+  --lightbox-shadow: var(--shadow-xl);
+  --lightbox-body-bg: var(--c-ink);
+  --lightbox-close-bg: var(--c-white);
+  --lightbox-close-text: var(--c-slate-700);
+  --lightbox-close-border: var(--c-line);
+}
